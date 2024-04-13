@@ -4,7 +4,7 @@
 [answer]
 # This is the initialization script for the database.
 initialize = """
-CREAT TABLE ...
+CREATE TABLE ...
 """
 
 # This is the correct answer for the given exercise
