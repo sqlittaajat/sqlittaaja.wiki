@@ -14,8 +14,8 @@ SELECT * FROM ...
 """
 
 [exercise]
-# This is a path to a ZIP-file for the student submissions.
-path = "submissions.zip"
+# This is the path to a ZIP-file for the student submissions.
+path = "path/to/submissions.zip"
 ```
 
 > [!NOTE]
