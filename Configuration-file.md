@@ -1,4 +1,4 @@
-## Example configuration file
+# Example configuration file
 
 ```toml
 [answer]
