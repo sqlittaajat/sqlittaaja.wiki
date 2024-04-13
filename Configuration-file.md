@@ -16,6 +16,11 @@ SELECT * FROM ...
 [exercise]
 # This is the path to a ZIP-file for the student submissions.
 path = "path/to/submissions.zip"
+
+[check_options]
+# This is the treshold value for similarity check.
+# If not provided, default is set to 0.9 (90%)
+treshold_pct = 0.9
 ```
 
 > [!NOTE]
