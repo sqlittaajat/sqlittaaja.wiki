@@ -1,4 +1,8 @@
-SQLittaaja requires two files to run: a configuration file in .toml format and a zip file containing exercise submissions.
+## SQLittaaja from command-line interface
+
+SQLittaaja requires two files to run:
+* a configuration file in .toml format and 
+* a zip file containing exercise submissions.
 
 By default, SQLittaaja looks for the '**config.toml**' file in the directory from which it is run. You can specify the configuration file with --config (short-hand: -c).
 ```bash
@@ -7,8 +11,6 @@ sqlittaaja -c your_config.toml
 
 Path to the zip file is defined in the configuration file at:
 ```toml
-#your_config.toml
-
 [exercise]
 # This is the path to a ZIP-file for the student submissions.
 path = "path/to/submissions.zip"
