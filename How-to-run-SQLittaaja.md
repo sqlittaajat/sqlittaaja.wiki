@@ -21,4 +21,5 @@ The zip file must have a folder for each student with the student's name on it. 
 exercises.zip\John Doe_5694529_assignsubmission_file\exercise_2.txt
 ```
 
-
+> [!NOTE]
+> About zip structure maybe in the Moodle section? .
