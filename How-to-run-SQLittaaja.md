@@ -14,4 +14,9 @@ Path to the zip file is defined in the configuration file at:
 path = "path/to/submissions.zip"
 ```
 The zip file must have a folder for each student with the student's name on it. Each folder contains the student's exercise submission file.
+```bash
+# For example:
+exercises.zip\John Doe_5694529_assignsubmission_file\exercise_2.txt
+```
+
 
