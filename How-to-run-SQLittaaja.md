@@ -13,3 +13,4 @@ Path to the zip file is defined in the configuration file at:
 # This is the path to a ZIP-file for the student submissions.
 path = "path/to/submissions.zip"
 ```
+The zip file must have a folder for each student with the student's name on it. Each folder contains the student's exercise submission file.
