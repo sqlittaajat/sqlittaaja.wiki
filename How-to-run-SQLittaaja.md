@@ -15,11 +15,11 @@ Path to the zip file is defined in the configuration file at:
 # This is the path to a ZIP-file for the student submissions.
 path = "path/to/submissions.zip"
 ```
-The zip file must have a folder for each student with the student's name on it. Each folder contains the student's exercise submission file.
+The zip file must have a directory for each student. The directory must be named accordingly: with the first student's name (which can include spaces), followed by an underscore character '_', which serves as a cutting-off point. Each directory contains the student's exercise submission file.
 ```bash
 # For example:
-exercises.zip\John Doe_5694529_assignsubmission_file\exercise_2.txt
+exercises.zip\John Doe_5694529_assignsubmission_file\exercise2.txt
 ```
 
 > [!NOTE]
-> About zip structure maybe in the Moodle section? .
+> About zip/folder structure maybe in the another section?
