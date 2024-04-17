@@ -1,4 +1,4 @@
-## SQLittaaja from command-line interface
+# SQLittaaja's command-line interface
 
 SQLittaaja requires two files to run:
 * a configuration file in .toml format and 
@@ -8,6 +8,8 @@ By default, SQLittaaja looks for the '**config.toml**' file in the directory fro
 ```bash
 sqlittaaja -c your_config.toml
 ```
+
+## Student submissions ZIP file and its structure
 
 Path to the zip file is defined in the configuration file at:
 ```toml
@@ -22,6 +24,3 @@ The zip file must have a directory for each student. The directory must be named
 # For example:
 exercises.zip\John Doe_5694529_assignsubmission_file\exercise2.txt
 ```
-
-> [!NOTE]
-> About zip/folder structure maybe in the another section?
