@@ -11,9 +11,11 @@ sqlittaaja -c your_config.toml
 
 Path to the zip file is defined in the configuration file at:
 ```toml
-[exercise]
+[[exercises]]
 # This is the path to a ZIP-file for the student submissions.
 path = "path/to/submissions.zip"
+# Other options
+# ...
 ```
 The zip file must have a directory for each student. The directory must be named accordingly: with the first student's name (which can include spaces), followed by an underscore character '_', which serves as a cutting-off point. Each directory contains the student's exercise submission file.
 ```bash
