@@ -1,11 +1,9 @@
 # How to create a configuration file
----
-SQLittaaja uses [TOML (Tom's Obvious Minimal Language)](https://toml.io/en/) as its configuration file format.
 
+SQLittaaja uses [TOML (Tom's Obvious Minimal Language)](https://toml.io/en/) as its configuration file format.
 
 The configuration file has to provide initialization data, the correct answer to the exercise, and the location path where student submissions to the exercise can be found.
 
----
 ## Configuration structure
 > [!IMPORTANT]  
 > Config file has to contain mandatory `[sections]` and `parameters` to run SQLittaaja.
